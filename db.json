@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "pin": "210640",
+      "role": "superuser",
+      "name": "Admin",
+      "staffId": "SU-001",
+      "jobDescription": "System Administrator"
+    }
+  ]
+}
